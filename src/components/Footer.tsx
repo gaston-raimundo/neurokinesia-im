@@ -39,9 +39,6 @@ export default function Footer() {
           <a href="tel:+543794258022" className="hover:text-teal-lt transition-colors">
             +54 379 425-8022
           </a>
-          <a href="tel:+543794608244" className="hover:text-teal-lt transition-colors">
-            +54 379 460-8244
-          </a>
           <a href="mailto:contacto@neurokinesiaim.com.ar" className="hover:text-teal-lt transition-colors">
             contacto@neurokinesiaim.com.ar
           </a>

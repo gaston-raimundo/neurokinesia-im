@@ -55,7 +55,7 @@ const jsonLd = {
   url: "https://www.neurokinesiaim.com.ar",
   logo: "https://www.neurokinesiaim.com.ar/icon.svg",
   image: "https://www.neurokinesiaim.com.ar/og-image.png",
-  telephone: ["+54-379-425-8022", "+54-379-460-8244"],
+  telephone: ["+54-379-425-8022"],
   email: "contacto@neurokinesiaim.com.ar",
   address: {
     "@type": "PostalAddress",

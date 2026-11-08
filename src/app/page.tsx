@@ -122,12 +122,6 @@ const TEAM = [
     initials: "MF",
     specialties: ["Rehabilitación Neurológica", "Rehabilitación Motora", "RPG"],
   },
-  {
-    name: "Isabel Leonora Aranda",
-    title: "Lic. en Kinesiología y Fisiatría",
-    initials: "IA",
-    specialties: ["Rehabilitación Pediátrica", "Rehabilitación Respiratoria", "Kinesiotaping"],
-  },
 ];
 
 // ── Componentes de sección ────────────────────────────────────────────────────
@@ -296,12 +290,12 @@ export default function HomePage() {
           <div className="mb-12">
             <SectionLabel>El equipo</SectionLabel>
             <SectionHeading>
-              Profesionales comprometidas<br />
+              Profesional comprometida<br />
               <em className="not-italic text-teal">con tu recuperación</em>
             </SectionHeading>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 max-w-md gap-8">
             {TEAM.map((member) => (
               <div
                 key={member.name}
