@@ -51,11 +51,11 @@ const jsonLd = {
   "@type": ["MedicalBusiness", "LocalBusiness"],
   name: "Neurokinesia IM",
   description:
-    "Centro de neuro kinesiología y rehabilitación en Corrientes, Argentina. Kinesiólogo y fisioterapeuta con turno exclusivo y seguimiento continuo. Especialistas en rehabilitación neurológica (Método Bobath, Therasuit, Perfetti), respiratoria, traumatológica, geriátrica, RPG (Método Tres Escuadras), kinesiotaping y rehabilitación de la deglución.",
+    "Centro de neuro kinesiología y rehabilitación en Corrientes, Argentina. Kinesiólogo y fisioterapeuta con turno exclusivo y seguimiento continuo. Especialistas en rehabilitación neurológica (Método Bobath), respiratoria, traumatológica, geriátrica, RPG (Método Tres Escuadras), kinesiotaping y rehabilitación de la deglución.",
   url: "https://www.neurokinesiaim.com.ar",
   logo: "https://www.neurokinesiaim.com.ar/icon.svg",
   image: "https://www.neurokinesiaim.com.ar/og-image.png",
-  telephone: ["+54-379-425-8022", "+54-379-460-8244"],
+  telephone: ["+54-379-425-8022"],
   email: "contacto@neurokinesiaim.com.ar",
   address: {
     "@type": "PostalAddress",
@@ -92,7 +92,7 @@ const jsonLd = {
     "@type": "OfferCatalog",
     name: "Servicios de Kinesiología y Rehabilitación",
     itemListElement: [
-      { "@type": "Offer", itemOffered: { "@type": "MedicalTherapy", name: "Rehabilitación Neurológica", description: "Niños, adolescentes y adultos. Método Bobath, Therasuit y Perfetti." } },
+      { "@type": "Offer", itemOffered: { "@type": "MedicalTherapy", name: "Rehabilitación Neurológica", description: "Niños, adolescentes y adultos. Método Bobath." } },
       { "@type": "Offer", itemOffered: { "@type": "MedicalTherapy", name: "Rehabilitación Respiratoria", description: "Kinesioterapia respiratoria, higiene bronquial y expansión pulmonar." } },
       { "@type": "Offer", itemOffered: { "@type": "MedicalTherapy", name: "Rehabilitación Motora", description: "Recuperación del movimiento y la fuerza tras lesión, enfermedad o cirugía." } },
       { "@type": "Offer", itemOffered: { "@type": "MedicalTherapy", name: "Rehabilitación Traumatológica", description: "Rehabilitación pre y post quirúrgica, lesiones ligamentarias y tendinosas." } },

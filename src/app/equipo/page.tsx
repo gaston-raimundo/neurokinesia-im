@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Kinesiólogos en Corrientes — El Equipo",
+  title: "Kinesiólogo en Corrientes — El Equipo",
   description:
-    "Kinesiólogas en Corrientes especializadas en neuro kinesiología y rehabilitación. Método Bobath, Therasuit, Perfetti y RPG Tres Escuadras. María del Mar Flores e Isabel Leonora Aranda.",
+    "Kinesióloga en Corrientes especializada en neuro kinesiología y rehabilitación. Método Bobath y RPG Tres Escuadras. María del Mar Flores.",
 };
 
 const WA_URL =
@@ -15,7 +15,7 @@ const TEAM = [
     name: "María del Mar Flores",
     initials: "MF",
     title: "Lic. en Kinesiología y Fisiatría",
-    bio: "Especializada en rehabilitación neurológica, motora y respiratoria, con formación en Método Perfetti y Reeducación Postural Global (Método Tres Escuadras). Orientada al abordaje integral del paciente, con evaluación funcional estandarizada y planificación de objetivos terapéuticos medibles.",
+    bio: "Especializada en rehabilitación neurológica, motora y respiratoria, con formación en Reeducación Postural Global (Método Tres Escuadras). Orientada al abordaje integral del paciente, con evaluación funcional estandarizada y planificación de objetivos terapéuticos medibles.",
     specialties: [
       "Rehabilitación Neurológica",
       "Rehabilitación Motora",
@@ -25,20 +25,6 @@ const TEAM = [
     ],
     phone: "+54 379 425-8022",
     waLink: "https://wa.me/5493794258022",
-  },
-  {
-    name: "Isabel Leonora Aranda",
-    initials: "IA",
-    title: "Lic. en Kinesiología y Fisiatría",
-    bio: "Especializada en rehabilitación neurológica y motora, con formación en Método Bobath, Therasuit y kinesioterapia respiratoria. Trabaja en coordinación con pediatras, neuropediatras, fonoaudiólogos y nutricionistas según cada caso.",
-    specialties: [
-      "Rehabilitación Pediátrica",
-      "Rehabilitación Respiratoria",
-      "Kinesiotaping",
-      "Rehabilitación de la Deglución",
-    ],
-    phone: "+54 379 460-8244",
-    waLink: "https://wa.me/5493794608244",
   },
 ];
 
@@ -59,7 +45,7 @@ export default function EquipoPage() {
             <em className="text-teal-lt not-italic">equipo</em>
           </h1>
           <p className="text-white/65 text-lg max-w-xl leading-relaxed">
-            Profesionales comprometidas con la recuperación de cada paciente,
+            Profesional comprometida con la recuperación de cada paciente,
             con formación continua y atención personalizada.
           </p>
         </div>

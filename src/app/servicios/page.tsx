@@ -14,7 +14,7 @@ const SERVICES = [
   {
     slug: "neurologica",
     name: "Rehabilitación Neurológica",
-    desc: "Niños, adolescentes y adultos. Especializadas en Método Bobath, Therasuit y Perfetti.",
+    desc: "Niños, adolescentes y adultos. Especializada en Método Bobath.",
     tags: ["ACV / Hemiparesia", "Parkinson", "Esclerosis Múltiple", "Lesión medular", "TCE"],
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6">
