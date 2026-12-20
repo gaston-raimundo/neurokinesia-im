@@ -26,7 +26,7 @@ const SERVICES: Record<
     patientDesc:
       "Recuperación del movimiento y la funcionalidad después de una lesión o enfermedad del sistema nervioso. Trabajamos con el cerebro y el cuerpo juntos para reconectar, compensar y mejorar tu calidad de vida.",
     clinicalDesc:
-      "Reeducación neuromuscular mediante Método Bobath, Therasuit y Perfetti. Atención a niños, adolescentes y adultos. Evaluación funcional estandarizada en primera consulta. Comunicación disponible con el médico derivador.",
+      "Reeducación neuromuscular mediante Método Bobath. Atención a niños, adolescentes y adultos. Evaluación funcional estandarizada en primera consulta. Comunicación disponible con el médico derivador.",
     indications: [
       "ACV / Hemiparesia",
       "Enfermedad de Parkinson",

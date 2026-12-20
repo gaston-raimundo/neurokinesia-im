@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Kinesiólogo en Corrientes — El Equipo",
   description:
-    "Kinesióloga en Corrientes especializada en neuro kinesiología y rehabilitación. Método Perfetti y RPG Tres Escuadras. María del Mar Flores.",
+    "Kinesióloga en Corrientes especializada en neuro kinesiología y rehabilitación. Método Bobath y RPG Tres Escuadras. María del Mar Flores.",
 };
 
 const WA_URL =
@@ -15,7 +15,7 @@ const TEAM = [
     name: "María del Mar Flores",
     initials: "MF",
     title: "Lic. en Kinesiología y Fisiatría",
-    bio: "Especializada en rehabilitación neurológica, motora y respiratoria, con formación en Método Perfetti y Reeducación Postural Global (Método Tres Escuadras). Orientada al abordaje integral del paciente, con evaluación funcional estandarizada y planificación de objetivos terapéuticos medibles.",
+    bio: "Especializada en rehabilitación neurológica, motora y respiratoria, con formación en Reeducación Postural Global (Método Tres Escuadras). Orientada al abordaje integral del paciente, con evaluación funcional estandarizada y planificación de objetivos terapéuticos medibles.",
     specialties: [
       "Rehabilitación Neurológica",
       "Rehabilitación Motora",
